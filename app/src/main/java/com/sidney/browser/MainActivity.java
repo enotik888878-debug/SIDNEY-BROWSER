@@ -1,4 +1,5 @@
 package com.sidney.browser;
+import android.graphics.drawable.GradientDrawable;
 
 import android.app.*;
 import android.os.*;
